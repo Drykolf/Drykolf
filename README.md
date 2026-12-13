@@ -1,6 +1,5 @@
 # 💫 About Me:
-I am a last year software engineer student at UTP Colombia, passionate about exploring the realms of coding, and building robust applications.
-
+Software engineer building production web apps and APIs with FastAPI, PostgreSQL, Nuxt/Vue and TypeScript. Medellín, Colombia.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jbarco00) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Drykolf) 
